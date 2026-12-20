@@ -1,0 +1,15 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+/index.html
+  Cache-Control: no-store, no-cache, must-revalidate
+/sw.js
+  Cache-Control: no-store, no-cache, must-revalidate
+/health.txt
+  Cache-Control: no-store, no-cache, must-revalidate
+/manifest.webmanifest
+  Cache-Control: no-store, must-revalidate
+/assets/*
+  Cache-Control: no-cache

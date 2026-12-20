@@ -1,0 +1,13 @@
+/* src/assets/css/print.css
+ * Gaya cetak faktur/laporan A4/A5/Letter dan struk thermal 58/80mm (PRD 15.5).
+ */
+@media print {
+  body { background: #FFFFFF !important; color: #000000 !important; }
+  .cfm-sidebar, .cfm-topbar-actions, .cfm-bottom-nav, .cfm-banner, .cfm-toast-region, .cfm-no-print {
+    display: none !important;
+  }
+  .cfm-main { padding: 0 !important; }
+  .cfm-card { border: 1px solid #CBD5E1 !important; box-shadow: none !important; break-inside: avoid; }
+}
+
+@page { size: A4; margin: 14mm; }

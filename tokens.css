@@ -1,0 +1,39 @@
+/* src/assets/css/tokens.css
+ * Token visual kanonis Cash Flow Monitor v6.0 (PRD 7.2).
+ * Seluruh teks di atas lime (#8FE830) wajib memakai ink gelap (#0F172A) untuk kontras WCAG AA >= 4.5:1.
+ */
+:root {
+  --cfm-sidebar: #121316;
+  --cfm-sidebar-surface: #1B1D23;
+  --cfm-sidebar-border: #262932;
+  --cfm-sidebar-text: #E5E7EB;
+  --cfm-sidebar-muted: #9CA3AF;
+
+  --cfm-lime: #8FE830;
+  --cfm-lime-hover: #7ED91E;
+  --cfm-lime-ink: #0F172A;
+
+  --cfm-canvas: #F4F5F7;
+  --cfm-card: #FFFFFF;
+  --cfm-border: #E5E7EB;
+  --cfm-ink: #0F172A;
+  --cfm-ink-muted: #475569;
+
+  --cfm-hero-from: #111827;
+  --cfm-hero-to: #1E2947;
+
+  --cfm-coral: #FF6B4A;
+  --cfm-coral-ink: #0F172A;
+  --cfm-emerald: #10B981;
+  --cfm-indigo: #5452F6;
+
+  --cfm-success: #067647;
+  --cfm-warning: #B54708;
+  --cfm-danger: #B42318;
+
+  --cfm-radius-sm: 10px;
+  --cfm-radius-md: 16px;
+  --cfm-radius-lg: 20px;
+  --cfm-shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04);
+  --cfm-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
